@@ -8,6 +8,6 @@
 .hero-part{
 	background-image: url("./images/hero1.svg");
 	background-repeat: no-repeat;
-	background-size: contain;
+	background-size: cover;
 	height: 600px;
 }
