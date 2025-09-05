@@ -1,0 +1,13 @@
+
+.containers{
+	max-width: 1350px;
+	padding: 0 20px;
+	margin: 0 auto;
+}
+
+.hero-part{
+	background-image: url("./images/hero1.svg");
+	background-repeat: no-repeat;
+	background-size: contain;
+	height: 600px;
+}
